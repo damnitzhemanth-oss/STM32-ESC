@@ -72,3 +72,10 @@ Flash the firmware using 3.3V V2 Programmer or something similar using STM32Cube
 - Notable Mentions : Ultra librarian, Component Search Engine and my music playlist.
 - YSWS : Embassy
 
+## 8. Gallery
+
+![PCB](Renders/PCB.png)
+![Schematic](Renders/S3.png)
+![Schematic](Renders/S4.png)
+![Schematic](Renders/S5.png)
+
