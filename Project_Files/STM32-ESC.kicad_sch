@@ -8669,6 +8669,12 @@
 		(uuid "2ab86911-b5bd-44d4-8445-6d64b6a0011a")
 	)
 	(junction
+		(at 63.5 331.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3b30941d-0f34-49ea-9c97-db3f32cf7a43")
+	)
+	(junction
 		(at 419.1 307.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8709,12 +8715,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4c3541e8-ca3a-4a8b-813b-1c44b68256a8")
-	)
-	(junction
-		(at 63.5 331.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4cf8d65f-52eb-4406-abf2-87c9bcbb3a07")
 	)
 	(junction
 		(at 114.3 153.67)
@@ -9274,13 +9274,13 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 331.47) (xy 73.66 331.47)
+			(xy 119.38 295.91) (xy 120.65 295.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4affd8a8-a7d2-4e8c-a50e-6520a2949fc4")
+		(uuid "4fc93eb8-fb25-44ff-8e77-09de74374aba")
 	)
 	(wire
 		(pts
@@ -9651,6 +9651,16 @@
 			(type default)
 		)
 		(uuid "97748a07-e647-4246-a2d1-2262f50c7e63")
+	)
+	(wire
+		(pts
+			(xy 63.5 331.47) (xy 73.66 331.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97933401-7195-431f-ad99-d48aa9792e8c")
 	)
 	(wire
 		(pts
@@ -13289,6 +13299,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 416.56 316.23 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "09bcf8da-b18e-4af6-b20d-04059954a617")
+		(property "Reference" "#PWR072"
+			(at 416.56 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+24V"
+			(at 416.56 321.564 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 416.56 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 416.56 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 416.56 316.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bae76e02-af07-4b63-afc3-bf2a293b9b22")
+		)
+		(instances
+			(project "STM32-ESC"
+				(path "/863439f3-51e2-46e5-976e-2ee6677b06f6"
+					(reference "#PWR072")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 186.69 359.41 90)
 		(unit 1)
@@ -15416,6 +15503,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 63.5 331.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2d9d7828-186d-4cb9-91e8-d447a279b0a4")
+		(property "Reference" "#PWR056"
+			(at 63.5 335.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+24V"
+			(at 63.5 326.136 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 331.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 331.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 63.5 331.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3b80d1a1-c433-4f3e-b322-d9f1f2772118")
+		)
+		(instances
+			(project "STM32-ESC"
+				(path "/863439f3-51e2-46e5-976e-2ee6677b06f6"
+					(reference "#PWR056")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 417.83 312.42 180)
 		(unit 1)
@@ -15801,6 +15965,83 @@
 			(project "STM32-ESC"
 				(path "/863439f3-51e2-46e5-976e-2ee6677b06f6"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 92.71 312.42 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35518ef8-0bc3-4635-98fb-f8c3eb0b0419")
+		(property "Reference" "#PWR054"
+			(at 92.71 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+24V"
+			(at 92.71 317.754 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 92.71 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83e4206c-a505-48ff-a1b2-624577de4de2")
+		)
+		(instances
+			(project "STM32-ESC"
+				(path "/863439f3-51e2-46e5-976e-2ee6677b06f6"
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -18326,83 +18567,6 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 120.65 295.91 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6083b6f2-0bdb-47a0-bab7-73959aba8210")
-		(property "Reference" "#PWR051"
-			(at 124.46 295.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "24V"
-			(at 115.316 295.91 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 120.65 295.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 120.65 295.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 120.65 295.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cfc96812-8cba-44de-96eb-e1fb7902fde8")
-		)
-		(instances
-			(project "STM32-ESC"
-				(path "/863439f3-51e2-46e5-976e-2ee6677b06f6"
-					(reference "#PWR051")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
 		(at 62.23 111.76 0)
 		(unit 1)
 		(body_style 1)
@@ -19587,6 +19751,83 @@
 			(project "STM32-ESC"
 				(path "/863439f3-51e2-46e5-976e-2ee6677b06f6"
 					(reference "#PWR047")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 124.46 346.71 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6d1ca0cd-799e-4a68-a3a9-3a86ff0d0eb8")
+		(property "Reference" "#PWR067"
+			(at 128.27 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+24V"
+			(at 119.126 346.71 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 124.46 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ca4571a4-c5c0-4df8-84b8-cf5a0063b34a")
+		)
+		(instances
+			(project "STM32-ESC"
+				(path "/863439f3-51e2-46e5-976e-2ee6677b06f6"
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -21178,83 +21419,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 416.56 316.23 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "88526df9-c733-49ca-8421-41fe8acc165a")
-		(property "Reference" "#PWR072"
-			(at 416.56 312.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "24V"
-			(at 416.56 321.564 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 416.56 316.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 416.56 316.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 416.56 316.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0ff86e2a-bb91-4e36-887b-7160f8127d14")
-		)
-		(instances
-			(project "STM32-ESC"
-				(path "/863439f3-51e2-46e5-976e-2ee6677b06f6"
-					(reference "#PWR072")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 290.83 110.49 180)
 		(unit 1)
@@ -22590,83 +22754,6 @@
 			(project "STM32-ESC"
 				(path "/863439f3-51e2-46e5-976e-2ee6677b06f6"
 					(reference "#FLG03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 124.46 346.71 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9a0ec03f-725e-4f6f-b2f1-f882d386517f")
-		(property "Reference" "#PWR067"
-			(at 128.27 346.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "24V"
-			(at 119.126 346.71 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 124.46 346.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 346.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 124.46 346.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d018b19b-a2ba-4e9c-bfbb-908741318590")
-		)
-		(instances
-			(project "STM32-ESC"
-				(path "/863439f3-51e2-46e5-976e-2ee6677b06f6"
-					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -24900,6 +24987,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 119.38 295.91 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c00a002a-a6f6-42f7-8930-09ecdcc9f261")
+		(property "Reference" "#PWR051"
+			(at 123.19 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+24V"
+			(at 114.046 295.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 119.38 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2df101fe-3ab0-4c6f-be95-94e8286f3196")
+		)
+		(instances
+			(project "STM32-ESC"
+				(path "/863439f3-51e2-46e5-976e-2ee6677b06f6"
+					(reference "#PWR051")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 236.22 314.96 0)
 		(unit 1)
@@ -26252,83 +26416,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 92.71 312.42 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "eab4ba47-854a-4016-b983-7ce8235ac045")
-		(property "Reference" "#PWR054"
-			(at 92.71 308.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "24V"
-			(at 92.71 317.754 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 92.71 312.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 92.71 312.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 92.71 312.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "89b16392-38f2-4652-b500-0f61f104e741")
-		)
-		(instances
-			(project "STM32-ESC"
-				(path "/863439f3-51e2-46e5-976e-2ee6677b06f6"
-					(reference "#PWR054")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 92.71 304.8 180)
 		(unit 1)
@@ -26479,83 +26566,6 @@
 			(project "STM32-ESC"
 				(path "/863439f3-51e2-46e5-976e-2ee6677b06f6"
 					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 63.5 331.47 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ed476359-a365-4252-a3cd-9a8d6cdcc47c")
-		(property "Reference" "#PWR056"
-			(at 63.5 335.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "24V"
-			(at 63.5 326.136 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 63.5 331.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 331.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 63.5 331.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5325ded6-ce84-48d1-a9cc-f5d3aa559bcb")
-		)
-		(instances
-			(project "STM32-ESC"
-				(path "/863439f3-51e2-46e5-976e-2ee6677b06f6"
-					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -27299,7 +27309,7 @@
 				)
 			)
 		)
-		(property "Value" "24V"
+		(property "Value" "+24V"
 			(at 157.226 302.26 90)
 			(show_name no)
 			(do_not_autoplace no)
