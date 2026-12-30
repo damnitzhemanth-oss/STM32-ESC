@@ -1,43 +1,50 @@
-"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
-1;"C1, C2, C3, C4";"C_0805_2012Metric";4;"0.1uF";;;
-2;"C5";"C_0805_2012Metric";1;"1 uF";;;
-3;"C6";"C_0603_1608Metric";1;"47 nF, 50V";;;
-4;"C7, C8, C11, C12, C13";"C_0805_2012Metric";5;"100nF";;;
-5;"C9";"CP_Radial_D10.0mm_P7.50mm";1;"220uF 35V";;;
-6;"C10";"C_1206_3216Metric";1;"10uF";;;
-7;"C14";"C_0603_1608Metric";1;"1 uF, 35V";;;
-8;"C15";"C_0603_1608Metric";1;"0.1 uF 50V X7R";;;
-9;"C16";"C_1210_3225Metric";1;"10 uF 50V X5R";;;
-10;"C17, C19, C20, C21, C24, C25";"C_0603_1608Metric";6;"100 nF";;;
-11;"C18";"C_1206_3216Metric";1;"10uF 35V X7R";;;
-12;"C22, C28";"CP_Radial_D8.0mm_P3.80mm";2;"100 uF 35V";;;
-13;"C23";"C_0603_1608Metric";1;"1 uF, 6.3V";;;
-14;"C26, C29";"CP_Radial_D8.0mm_P3.80mm";2;"220uF 10V";;;
-15;"C27, C30, C31, C32";"C_0603_1608Metric";4;"100nF";;;
-16;"D1";"LED_0402_1005Metric";1;"Status";;;
-17;"D2";"D_SMB";1;"SMBJ30A";;;
-18;"D3, D4";"D_DO-201AD_P15.24mm_Horizontal";2;"1N5822";;;
-19;"F1";"Fuse_Blade_ATO_directSolder";1;"30A";;;
-20;"FB1";"L_0603_1608Metric";1;"600 @ 100 MHz";;;
-21;"J1";"PinHeader_1x04_P2.54mm_Vertical";1;"SWD Header";;;
-22;"J2";"JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical";1;"INPUT";;;
-23;"J3";"TerminalBlock_4Ucon_1x03_P3.50mm_Vertical";1;"PhaseMotors";;;
-24;"J4";"AMASS_XT60PW-M_1x02_P7.20mm_Horizontal";1;"Power_Input";;;
-25;"J5";"PinHeader_1x03_P2.54mm_Vertical";1;"Throttle-In";;;
-26;"J6";"PinHeader_1x04_P2.54mm_Vertical";1;"UART Debug";;;
-27;"L1, L2";"L_Bourns_SRP1245A";2;"47 uH 3A";;;
-28;"Q1, Q2, Q3, Q4, Q5, Q6";"TDSON-8-1";6;"CSD18532Q5B";;;
-29;"Q7";"TO-263-2";1;"Q_PMOS_GDS";;;
-30;"R1";"R_0805_2012Metric";1;"1k";;;
-31;"R2, R5, R13";"R_Shunt_Vishay_WSK2512_6332Metric_T2.21mm";3;"1m,2W";;;
-32;"R3, R4, R6, R7, R8, R9, R17, R18";"R_0805_2012Metric";8;"10k";;;
-33;"R10, R14, R15";"R_0603_1608Metric";3;"1k";;;
-34;"R11, R16";"R_0805_2012Metric";2;"100k";;;
-35;"R12";"R_0805_2012Metric";1;"10";;;
-36;"RV1";"Potentiometer_ACP_CA6-VSMD_Vertical_Hole";1;"10k";;;
-37;"TH1";"R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal";1;"10k NTC";;;
-38;"U1";"QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm";1;"STM32G431CBU6";;;
-39;"U2";"WQFN-40_L6.0-W6.0-P0.50-TL-EP4.5";1;"DRV8323SRTAR";;;
-40;"U3";"TO-263-5_TabPin3";1;"LM2596S-3.3";;;
-41;"U4";"TO-263-5_TabPin3";1;"LM2596S-5";;;
-42;"U5";"USON-10_2.5x1.0mm_P0.5mm";1;"TPD4E05U06DQA";;;
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Exclude from Simulation","Exclude from Position Files","Footprint","Datasheet","Unit Price (USD)","Net Price (USD)","LCSC Part #","LCSC Link","JLCPCB Status"
+"C1","1","22uF Ceramic","","","","","${EXCLUDE_FROM_POS_FILES}","Capacitor_SMD:C_0603_1608Metric","","0.0786","0.0786","C46635917","https://www.lcsc.com/product-detail/C46635917.html","Extended"
+"C2,C3","2","100nF Ceramic","","","","","${EXCLUDE_FROM_POS_FILES}","Capacitor_SMD:C_0603_1608Metric","","0.0014","0.0028","C14663","https://www.lcsc.com/product-detail/C14663.html","JLCPCB Basic"
+"C4","1","22µF","","","","","${EXCLUDE_FROM_POS_FILES}","Capacitor_SMD:C_0603_1608Metric","","0.0786","0.0786","C46635917","https://www.lcsc.com/product-detail/C46635917.html","Extended"
+"C7","1","47nF","","","","","${EXCLUDE_FROM_POS_FILES}","Capacitor_SMD:C_0402_1005Metric","","0.0027","0.0027","C1525","https://www.lcsc.com/product-detail/C1525.html","JLCPCB Basic"
+"C8,C10,C11,C20,C21,C22,C23,C24,C25,C26,C31,C32,C33,C34,C35,C36,C37","17","1uF","","","","","${EXCLUDE_FROM_POS_FILES}","Capacitor_SMD:C_0603_1608Metric","","0.0058","0.0986","C15849","https://www.lcsc.com/product-detail/C15849.html","JLCPCB Basic"
+"C9","1","4.7uF","","","","","${EXCLUDE_FROM_POS_FILES}","Capacitor_SMD:C_0603_1608Metric","","0.0324","0.0324","C19666","https://www.lcsc.com/product-detail/C19666.html","JLCPCB Basic"
+"C12,C15,C16,C17,C18,C19,C29,C30","8","100nF","","","","","${EXCLUDE_FROM_POS_FILES}","Capacitor_SMD:C_0402_1005Metric","","0.0014","0.0112","C1525","https://www.lcsc.com/product-detail/C1525.html","JLCPCB Basic"
+"C13,C14","2","2.2uF","","","","","${EXCLUDE_FROM_POS_FILES}","Capacitor_SMD:C_0603_1608Metric","","0.0246","0.0492","C23630","https://www.lcsc.com/product-detail/C23630.html","JLCPCB Basic"
+"C27,C28","2","10uF","","","","","${EXCLUDE_FROM_POS_FILES}","Capacitor_SMD:C_0603_1608Metric","","0.0323","0.0646","C19702","https://www.lcsc.com/product-detail/C19702.html","JLCPCB Basic"
+"C38,C39,C40,C41,C42","5","100pF","","","","","${EXCLUDE_FROM_POS_FILES}","Capacitor_SMD:C_0402_1005Metric","","0.0044","0.0220","C1546","https://www.lcsc.com/product-detail/C1546.html","JLCPCB Basic"
+"D1","1","LED_RED","","","","","${EXCLUDE_FROM_POS_FILES}","LED_SMD:LED_0603_1608Metric","","0.0135","0.0135","C2286","https://www.lcsc.com/product-detail/C2286.html","JLCPCB Basic"
+"D2","1","LED_GREEN","","","","","${EXCLUDE_FROM_POS_FILES}","LED_SMD:LED_0603_1608Metric","","0.0242","0.0242","C72043","https://www.lcsc.com/product-detail/C72043.html","JLCPCB Basic"
+"FB1","1","FerriteBead","","","","","${EXCLUDE_FROM_POS_FILES}","Inductor_SMD:L_0603_1608Metric","","0.0079","0.0079","C1017","https://www.lcsc.com/product-detail/C1017.html","JLCPCB Basic"
+"FL1","1","0900FM15K0039","","","","","${EXCLUDE_FROM_POS_FILES}","RF_Converter:Balun_Johanson_0900FM15K0039","https://www.johansontechnology.com/datasheets/0900FM15K0039/0900FM15K0039.pdf","0.6924","0.6924","C5224443","https://www.lcsc.com/product-detail/C5224443.html","Extended"
+"FPC1","1","FPC-05F-20PH20","","","","","${EXCLUDE_FROM_POS_FILES}","Meow_footprints:FPC-SMD_20P-P0.50_XUNPU_FPC-05F-20PH20","https://www.lcsc.com/datasheet/C2856803.pdf","0.1462","0.1462","C2856803","https://www.lcsc.com/product-detail/C2856803.html","Extended"
+"J1","1","USB_C_Receptacle_PowerOnly_6P","","","","","${EXCLUDE_FROM_POS_FILES}","Connector_USB:USB_C_Receptacle_GCT_USB4135-GF-A_6P_TopMnt_Horizontal","https://www.usb.org/sites/default/files/documents/usb_type-c.zip","0.2957","0.2957","C2765186","https://www.lcsc.com/product-detail/C2765186.html","Extended"
+"J2,J9,J10","3","P_H","","","","","${EXCLUDE_FROM_POS_FILES}","Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical","","0.0262","0.0786","C124378","https://www.lcsc.com/product-detail/C124378.html","JLCPCB Basic"
+"J3,J4,J5,J6,J7,J8","6","Conn_01x04_Pin","","","","","${EXCLUDE_FROM_POS_FILES}","Connector_PinHeader_2.00mm:PinHeader_1x04_P2.00mm_Vertical","","0.0245","0.1470","C604852","https://www.lcsc.com/product-detail/C604852.html","Extended"
+"L1","1","2.2 uH Power Inductor","","","","","${EXCLUDE_FROM_POS_FILES}","Inductor_SMD:L_0805_2012Metric","","0.0840","0.0840","C41651","https://www.lcsc.com/product-detail/C41651.html","Extended"
+"L2","1","15 uH","","","","","${EXCLUDE_FROM_POS_FILES}","Inductor_SMD:L_0805_2012Metric","","0.0529","0.0529","C383402","https://www.lcsc.com/product-detail/C383402.html","Extended"
+"Q1","1","FS8205A_C2830320","","","","","${EXCLUDE_FROM_POS_FILES}","Easyeda:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR","https://www.lcsc.com/datasheet/C2830320.pdf","0.0308","0.0308","C2830320","https://www.lcsc.com/product-detail/C2830320.html","Extended"
+"R1,R2,R4,R7,R8","5","1k","","","","","${EXCLUDE_FROM_POS_FILES}","Resistor_SMD:R_0603_1608Metric","","0.0182","0.0910","C21190","https://www.lcsc.com/product-detail/C21190.html","JLCPCB Basic"
+"R3","1","68k","","","","","${EXCLUDE_FROM_POS_FILES}","Resistor_SMD:R_0603_1608Metric","","0.0020","0.0020","C4168069","https://www.lcsc.com/product-detail/C4168069.html","Extended"
+"R5,R6","2","5.1k","","","","","${EXCLUDE_FROM_POS_FILES}","Resistor_SMD:R_0603_1608Metric","","0.0013","0.0026","C23186","https://www.lcsc.com/product-detail/C23186.html","JLCPCB Basic"
+"R9,R10","2","10k","","","","","${EXCLUDE_FROM_POS_FILES}","Resistor_SMD:R_0603_1608Metric","","0.0248","0.0496","C25804","https://www.lcsc.com/product-detail/C25804.html","JLCPCB Basic"
+"R11","1","0","","","","","${EXCLUDE_FROM_POS_FILES}","Resistor_SMD:R_0603_1608Metric","","0.0037","0.0037","C21189","https://www.lcsc.com/product-detail/C21189.html","JLCPCB Basic"
+"TH1","1","10k Thermistor_NTC","","","","","${EXCLUDE_FROM_POS_FILES}","Resistor_SMD:R_0603_1608Metric","","0.0206","0.0206","C279936","https://www.lcsc.com/product-detail/C279936.html","Extended"
+"TP1","1","Bat+","","","","","${EXCLUDE_FROM_POS_FILES}","TestPoint:TestPoint_Pad_D2.0mm","","0.2000","0.2000","C172771","https://www.lcsc.com/product-detail/C172771.html","Extended"
+"TP2","1","Bat-","","","","","${EXCLUDE_FROM_POS_FILES}","TestPoint:TestPoint_Pad_D2.0mm","","0.2000","0.2000","C172771","https://www.lcsc.com/product-detail/C172771.html","Extended"
+"TP3","1","Out+","","","","","${EXCLUDE_FROM_POS_FILES}","TestPoint:TestPoint_Pad_D2.0mm","","0.2000","0.2000","C172771","https://www.lcsc.com/product-detail/C172771.html","Extended"
+"TP4","1","Out-","","","","","${EXCLUDE_FROM_POS_FILES}","TestPoint:TestPoint_Pad_D2.0mm","","0.2000","0.2000","C172771","https://www.lcsc.com/product-detail/C172771.html","Extended"
+"U1","1","nRF52840","","","","","${EXCLUDE_FROM_POS_FILES}","Package_DFN_QFN:Nordic_AQFN-73-1EP_7x7mm_P0.5mm","http://infocenter.nordicsemi.com/topic/com.nordic.infocenter.nrf52/dita/nrf52/chips/nrf52840.html","22.1347","22.1347","C190794","https://www.lcsc.com/product-detail/C190794.html","Extended"
+"U2","1","SX1262IMLTRT","","","","","${EXCLUDE_FROM_POS_FILES}","Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm","https://semtech.file.force.com/sfc/dist/version/download/?oid=00DE0000000JelG&ids=0682R00000IjPWSQA3&d=%2Fa%2F2R000000Un7F%2FyT.fKdAr9ZAo3cJLc4F2cBdUsMftpT2vsOICP7NmvMo","1.7034","1.7034","C191341","https://www.lcsc.com/product-detail/C191341.html","Extended"
+"U3","1","L76K","","","","","${EXCLUDE_FROM_POS_FILES}","Meow_footprints:GPS-SMD_18P-L10.1-W9.7-P1.10","https://www.lcsc.com/datasheet/C2838031.pdf","12.69","12.69","C2838031","https://www.lcsc.com/product-detail/C2838031.html","Extended"
+"U4","1","IP2312-4V35","","","","","${EXCLUDE_FROM_POS_FILES}","Easyeda:ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP","https://www.lcsc.com/datasheet/C605433.pdf","0.2003","0.2003","C605433","https://www.lcsc.com/product-detail/C605433.html","Extended"
+"U5","1","DW01A","","","","","${EXCLUDE_FROM_POS_FILES}","Package_TO_SOT_SMD:SOT-23-6","https://hmsemi.com/downfile/DW01A.PDF","0.0146","0.0146","C2927799","https://www.lcsc.com/product-detail/C2927799.html","Extended"
+"U6","1","AS179-92LF","","","","","${EXCLUDE_FROM_POS_FILES}","Package_TO_SOT_SMD:SOT-363_SC-70-6","http://www.skyworksinc.com/uploads/documents/AS179_92LF_200176H.pdf","0.6888","0.6888","C55090140","https://www.lcsc.com/product-detail/C55090140.html","Extended"
+"U7","1","AMS1117-3.3","","","","","${EXCLUDE_FROM_POS_FILES}","Package_TO_SOT_SMD:SOT-223-3_TabPin2","http://www.advanced-monolithic.com/pdf/ds1117.pdf","0.1311","0.1311","C6186","https://www.lcsc.com/product-detail/C6186.html","JLCPCB Basic"
+"Y1,Y2","2","35 MHz","","","","","${EXCLUDE_FROM_POS_FILES}","Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm","","0.4260","0.8520","C824527","https://www.lcsc.com/product-detail/C824527.html","Extended"
+"PCB1","1","6-Layer PCB Fabrication (50x50mm, 5pcs)","","","","","","","","0.4000","0.4000","","https://jlcpcb.com/","N/A"
+"ASM1","1","SMT Assembly - Setup Fee","","","","","","","","8.1800","8.1800","","https://jlcpcb.com/","N/A"
+"ASM2","1","SMT Assembly - Stencil Fee","","","","","","","","1.5300","1.5300","","https://jlcpcb.com/","N/A"
+"ASM3","1","Feeder Loading Fee (Extended Parts, ~17 unique)","","","","","","","","52.1900","52.1900","","https://jlcpcb.com/","N/A"
+"ASM4","1","SMT Placement (approx. 350 joints)","","","","","","","","0.5600","0.5600","","https://jlcpcb.com/","N/A"
+"ASM5","1","Hand-Soldering Labor","","","","","","","","3.5800","3.5800","","https://jlcpcb.com/","N/A"
+"ASM6","1","Confirm Parts Placement","","","","","","","","0.4500","0.4500","","https://jlcpcb.com/","N/A"
+"","","","","","","","","","","","COMPONENTS TOTAL","39.0504","",""
+"","","","","","","","","","","","PCBA ADD-ONS TOTAL","66.8900","",""
+"","","","","","","","","","","","GRAND TOTAL (1 board)","105.9404","",""
